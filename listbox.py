@@ -1,0 +1,11 @@
+from tkinter import *
+top=Tk()
+Lb=Listbox(top)
+Lb.insert(1,"python")
+Lb.insert(2,"java")
+Lb.insert(3,"c")
+Lb.insert(4,"cpp")
+Lb.insert(5,"html,css,javascript")
+Lb.insert(6,"php")
+Lb.pack()
+top.mainloop()

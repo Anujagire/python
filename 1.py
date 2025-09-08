@@ -1,0 +1,5 @@
+print(12345)
+print(1,2,3,4,5,sep='*')
+print(1,2,3,4,5,sep='#',end='$')
+print("i love{0}and{1}".format("bread","butter"))
+print("i love{1}and{0}".format("bread","butter"))

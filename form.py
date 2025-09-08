@@ -1,0 +1,10 @@
+from tkinter import *
+top=Tk()
+top.geometry("300x200")
+a=Label(top,text="a:").place(x=30,y=50)
+b=Label(top,text="b:").place(x=30,y=90)
+b1=Button (top,text="add",activebackground="purple",activeforeground="blue")
+b1.place(x=130,y=140)
+e1=Entry(top).place(x=40,y=50)
+e2=Entry(top).place(x=40,y=53)
+top.mainloop()
